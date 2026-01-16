@@ -92,18 +92,8 @@ SQL was used to answer business questions such as:
 * Subscription behavior of repeat customers
 * Revenue by age group
 
----
 
-## Presentation
 
-The main findings are shown in a Gamma slide deck, focusing on:
-
-* Revenue trends
-* Customer groups
-* Product performance
-* Key business insights
-
-*(Link or file can be added here)*
 
 ---
 
